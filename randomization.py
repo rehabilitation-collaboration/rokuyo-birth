@@ -39,12 +39,17 @@ def random_starts(lunar: pd.DataFrame, n: int = N_CALENDARS, seed: int = SEED) -
 class NullModel:
     """The paper's model without rokuyo for one set of days, ready to take any rokuyo calendar."""
 
-    def __init__(self, df: pd.DataFrame, place: str, lunar: pd.DataFrame):
-        subset, X = prepare_model_data(df, place)
+    def __init__(self, df: pd.DataFrame, place: str, lunar: pd.DataFrame, design=prepare_model_data):
+        subset, X = design(df, place)
         subset = subset.sort_values("date")
         X = X.loc[subset.index, [c for c in X if not c.startswith("rok_")]]
         y = subset["births"].to_numpy(float)
-        fit = sm.NegativeBinomial(y, X, loglike_method="nb2").fit(disp=False, maxiter=500)
+        model = sm.NegativeBinomial(y, X, loglike_method="nb2")
+        fit = model.fit(disp=False, maxiter=500)
+        if not fit.mle_retvals["converged"]:
+            fit = model.fit(disp=False, maxiter=500, method="bfgs", start_params=fit.params, gtol=1e-4)
+        if not fit.mle_retvals["converged"]:
+            raise RuntimeError("the model without rokuyo did not converge")
         mu = fit.predict(X).to_numpy()
         self.sw = np.sqrt(mu / (1 + fit.params["alpha"] * mu))
         self.A = np.linalg.qr(X.to_numpy() * self.sw[:, None])[0]
