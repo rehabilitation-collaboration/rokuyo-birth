@@ -46,6 +46,11 @@ KNOWN_ROKUYO = [
     # Edge cases: year boundaries
     (datetime.date(2023, 12, 31), "大安"),
     (datetime.date(2015, 1, 1), "先負"),
+    # 2017 February-March: lunar month 2 begins on 26 February (NAOJ: new moon at 23:58 JST); qreki says the 27th
+    (datetime.date(2017, 2, 25), "大安"),  # lunar 1/29
+    (datetime.date(2017, 2, 26), "友引"),  # lunar 2/1
+    (datetime.date(2017, 3, 27), "先勝"),  # lunar 2/30
+    (datetime.date(2017, 3, 28), "先負"),  # lunar 3/1
 ]
 
 
