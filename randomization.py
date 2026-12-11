@@ -18,7 +18,7 @@ from analysis import prepare_model_data
 from definitions import ROKUYO_NAMES, ROKUYO_REFERENCE
 from rokuyo import get_lunar_date
 
-N_CALENDARS = 9999
+N_CALENDARS = 99999
 SEED = 20261211
 DAYS = [(i, n) for i, n in ROKUYO_NAMES.items() if n != ROKUYO_REFERENCE]  # the five compared with Taian
 MEAN = np.full(len(DAYS), 1 / len(DAYS))
