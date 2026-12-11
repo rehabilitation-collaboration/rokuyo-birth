@@ -8,70 +8,70 @@ Covariates: day-of-week, holiday, month, year (linear trend)
 [All birth places combined]
 --- TOTAL ---
 N observations: 3653
-Log-likelihood: -24102.6
-AIC: 48257.3  BIC: 48418.5
+Log-likelihood: -24102.5
+AIC: 48257.0  BIC: 48418.2
 Alpha (overdispersion): 0.0056
 Converged: True
 
 Rokuyo           RR           95% CI    p-value    p(Holm)  Sig
 --------------------------------------------------------------
 Taian         1.000      (reference)
-Butsumetsu   0.9933 (0.9847-1.0020)     0.1312     0.2513     
-Senbu        0.9930 (0.9844-1.0018)     0.1172     0.2513     
-Sensho       0.9914 (0.9828-1.0001)     0.0526     0.2106     
-Shakku       0.9909 (0.9823-0.9996)     0.0401     0.2005     
-Tomobiki     0.9923 (0.9837-1.0010)     0.0838     0.2513     
+Butsumetsu   0.9931 (0.9845-1.0018)     0.1181     0.2384     
+Senbu        0.9930 (0.9843-1.0017)     0.1127     0.2384     
+Sensho       0.9913 (0.9827-0.9999)     0.0483     0.1930     
+Shakku       0.9906 (0.9820-0.9993)     0.0334     0.1670     
+Tomobiki     0.9922 (0.9836-1.0009)     0.0795     0.2384     
 
 [Hospital births only]
 --- HOSPITAL ---
 N observations: 3653
-Log-likelihood: -22413.0
-AIC: 44878.0  BIC: 45039.2
+Log-likelihood: -22412.9
+AIC: 44877.9  BIC: 45039.2
 Alpha (overdispersion): 0.0074
 Converged: True
 
 Rokuyo           RR           95% CI    p-value    p(Holm)  Sig
 --------------------------------------------------------------
 Taian         1.000      (reference)
-Butsumetsu   0.9932 (0.9831-1.0034)     0.1893     0.3445     
-Senbu        0.9926 (0.9825-1.0028)     0.1545     0.3445     
-Sensho       0.9897 (0.9797-0.9998)     0.0465     0.1863     
-Shakku       0.9892 (0.9792-0.9994)     0.0373     0.1863     
-Tomobiki     0.9918 (0.9818-1.0020)     0.1148     0.3445     
+Butsumetsu   0.9929 (0.9829-1.0031)     0.1735     0.3624     
+Senbu        0.9926 (0.9825-1.0028)     0.1526     0.3624     
+Sensho       0.9896 (0.9796-0.9998)     0.0447     0.1790     
+Shakku       0.9891 (0.9790-0.9992)     0.0346     0.1730     
+Tomobiki     0.9920 (0.9819-1.0021)     0.1208     0.3624     
 
 [Clinic births only]
 --- CLINIC ---
 N observations: 3653
-Log-likelihood: -21052.0
-AIC: 42156.0  BIC: 42317.3
+Log-likelihood: -21051.8
+AIC: 42155.7  BIC: 42316.9
 Alpha (overdispersion): 0.0045
 Converged: True
 
 Rokuyo           RR           95% CI    p-value    p(Holm)  Sig
 --------------------------------------------------------------
 Taian         1.000      (reference)
-Butsumetsu   0.9931 (0.9849-1.0014)     0.1035     0.4489     
-Senbu        0.9930 (0.9848-1.0013)     0.0980     0.4489     
-Sensho       0.9931 (0.9849-1.0014)     0.1018     0.4489     
-Shakku       0.9928 (0.9846-1.0011)     0.0898     0.4489     
-Tomobiki     0.9931 (0.9849-1.0014)     0.1028     0.4489     
+Butsumetsu   0.9929 (0.9848-1.0012)     0.0944     0.3525     
+Senbu        0.9929 (0.9847-1.0012)     0.0948     0.3525     
+Sensho       0.9929 (0.9847-1.0011)     0.0909     0.3525     
+Shakku       0.9924 (0.9842-1.0006)     0.0705     0.3525     
+Tomobiki     0.9928 (0.9846-1.0011)     0.0879     0.3525     
 
 [Midwifery births only (negative control: no C-sections)]
 --- MIDWIFERY ---
 N observations: 3653
-Log-likelihood: -9819.5
-AIC: 19690.9  BIC: 19852.2
+Log-likelihood: -9819.1
+AIC: 19690.1  BIC: 19851.4
 Alpha (overdispersion): 0.0036
 Converged: True
 
 Rokuyo           RR           95% CI    p-value    p(Holm)  Sig
 --------------------------------------------------------------
 Taian         1.000      (reference)
-Butsumetsu   0.9893 (0.9580-1.0216)     0.5109     1.0000     
-Senbu        1.0010 (0.9694-1.0336)     0.9533     1.0000     
-Sensho       0.9778 (0.9467-1.0098)     0.1714     0.5142     
-Shakku       0.9740 (0.9430-1.0059)     0.1092     0.4370     
-Tomobiki     0.9610 (0.9304-0.9926)     0.0160     0.0802     
+Butsumetsu   0.9882 (0.9570-1.0205)     0.4701     0.9403     
+Senbu        0.9965 (0.9651-1.0290)     0.8325     0.9403     
+Sensho       0.9771 (0.9461-1.0090)     0.1578     0.4733     
+Shakku       0.9689 (0.9381-1.0007)     0.0550     0.2201     
+Tomobiki     0.9581 (0.9276-0.9896)     0.0095     0.0476    *
 
 --- DAY-OF-WEEK EFFECTS (Total, for comparison) ---
 Day              RR           95% CI    p-value
@@ -84,4 +84,4 @@ Thursday     1.0138 (1.0043-1.0234)     0.0043
 Tuesday      1.0896 (1.0794-1.0999)     0.0000
 Wednesday    1.0491 (1.0392-1.0590)     0.0000
 
-Holiday effect: RR=0.7150 (0.7065-0.7235), p=0.0000
+Holiday effect: RR=0.7150 (0.7065-0.7236), p=0.0000
