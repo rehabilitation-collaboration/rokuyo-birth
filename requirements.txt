@@ -1,0 +1,17 @@
+ephem==4.2
+jpholiday==1.0.3
+lunardate==0.2.2
+Markdown==3.10.2
+matplotlib==3.10.8
+numpy==2.4.3
+pandas==3.0.1
+patsy==1.0.2
+pyarrow==23.0.1
+pytest==9.0.2
+python-dotenv==1.2.2
+qreki @ git+https://github.com/fgshun/qreki_py@b42abe2
+requests==2.32.5
+scipy==1.17.1
+seaborn==0.13.2
+statsmodels==0.14.6
+weasyprint==68.1

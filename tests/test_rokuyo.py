@@ -12,6 +12,7 @@ Uses qreki (Japanese lunisolar calendar) as primary calculation engine.
 import datetime
 import sys
 from pathlib import Path
+from unittest.mock import patch
 
 import pytest
 
@@ -46,6 +47,11 @@ KNOWN_ROKUYO = [
     # Edge cases: year boundaries
     (datetime.date(2023, 12, 31), "大安"),
     (datetime.date(2015, 1, 1), "先負"),
+    # 2017 February-March: lunar month 2 begins on 26 February (NAOJ: new moon at 23:58 JST); qreki says the 27th
+    (datetime.date(2017, 2, 25), "大安"),  # lunar 1/29
+    (datetime.date(2017, 2, 26), "友引"),  # lunar 2/1
+    (datetime.date(2017, 3, 27), "先勝"),  # lunar 2/30
+    (datetime.date(2017, 3, 28), "先負"),  # lunar 3/1
 ]
 
 
@@ -53,6 +59,13 @@ KNOWN_ROKUYO = [
 def test_rokuyo_against_ground_truth(date, expected_ja):
     """Verify rokuyo calculation matches published calendar data."""
     assert calc_rokuyo_ja(date) == expected_ja
+
+
+def test_uncorrected_labels_of_2017():
+    """Without the fix: the other version of the 2017 calendar described by Yuasa (2017), 26 February = Shakku."""
+    with patch("rokuyo.LUNAR_MONTH_FIXES", []):
+        labels = [calc_rokuyo_ja(datetime.date(2017, m, d)) for m, d in ((2, 26), (2, 27), (3, 27), (3, 28))]
+    assert labels == ["赤口", "友引", "赤口", "先負"]
 
 
 def test_rokuyo_index_range():

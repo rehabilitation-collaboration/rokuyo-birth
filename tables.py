@@ -6,13 +6,14 @@ import numpy as np
 import pandas as pd
 
 from analysis import extract_rokuyo_results, fit_negative_binomial, model_diagnostics
-from data_loader import load_analysis_data
+from data_loader import fetch_estat_raw, load_analysis_data, parse_estat_raw
 from definitions import ALPHA, ROKUYO_REFERENCE
 from exploratory import ROKUYO_ORDER, rokuyo_by_place, rokuyo_summary
 from sensitivity import (
     sensitivity_1_exclude_holiday_adjacent,
     sensitivity_2_exclude_special_periods,
     sensitivity_3_weekday_stratified,
+    sensitivity_4_daytime_vs_night,
     sensitivity_5_temporal_trend,
 )
 
@@ -190,7 +191,7 @@ def table2_main_analysis(df: pd.DataFrame) -> tuple[str, str]:
     return md, tex
 
 
-def table3_sensitivity(df: pd.DataFrame) -> tuple[str, str]:
+def table3_sensitivity(df: pd.DataFrame, hourly: pd.DataFrame) -> tuple[str, str]:
     """Table 3: Sensitivity analysis summary.
 
     Returns (markdown, latex) strings.
@@ -206,6 +207,10 @@ def table3_sensitivity(df: pd.DataFrame) -> tuple[str, str]:
     s3 = sensitivity_3_weekday_stratified(df)
     analyses["S3a"] = s3["weekday"]
     analyses["S3b"] = s3["weekend"]
+    print("  S4: Daytime/nighttime stratification...")
+    s4 = sensitivity_4_daytime_vs_night(hourly)
+    analyses["S4a"] = s4["daytime"]
+    analyses["S4b"] = s4["nighttime"]
     print("  S5: Temporal trend...")
     s5 = sensitivity_5_temporal_trend(df)
     for period_label, period_data in s5.items():
@@ -216,6 +221,8 @@ def table3_sensitivity(df: pd.DataFrame) -> tuple[str, str]:
         "S2": "Excl. special periods",
         "S3a": "Weekdays only",
         "S3b": "Weekends only",
+        "S4a": "Daytime births",
+        "S4b": "Nighttime births",
         "S5:2015-2019": "2015-2019",
         "S5:2020-2024": "2020-2024",
     }
@@ -295,7 +302,7 @@ def main():
     md2, tex2 = table2_main_analysis(df)
 
     print("Generating Table 3: Sensitivity analyses...")
-    md3, tex3 = table3_sensitivity(df)
+    md3, tex3 = table3_sensitivity(df, parse_estat_raw(fetch_estat_raw()))
 
     # Save Markdown
     md_path = RESULTS_DIR / "tables.md"

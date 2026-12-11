@@ -197,7 +197,7 @@ def fig3_forest_plot(df: pd.DataFrame, save: bool = True) -> plt.Figure:
         f"(ref: {ROKUYO_REFERENCE}, adjusted for DOW, holiday, month, year)",
         fontsize=12, fontweight="bold",
     )
-    ax.legend(loc="lower right", fontsize=9)
+    ax.legend(loc="upper right", fontsize=9)
     ax.invert_yaxis()
 
     plt.tight_layout()

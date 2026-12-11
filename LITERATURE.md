@@ -1,6 +1,7 @@
 # LITERATURE REVIEW
 # Rokuyo and Birth Patterns in Japan: An Epidemiological Study
 # Last updated: 2026-03-22
+# Working notes made before the original posting; not updated for the corrected version (December 2026)
 
 ---
 

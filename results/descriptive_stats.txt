@@ -11,20 +11,20 @@ Median daily births: 2395
 Range: 1,063 - 3,679
 
 --- Mean Daily Births by Rokuyo (Total) ---
-  Taian       :  2345.6 (SD  546.4)  n=609 days
-  Shakku      :  2326.9 (SD  522.4)  n=609 days
-  Sensho      :  2335.3 (SD  533.2)  n=610 days
-  Tomobiki    :  2342.7 (SD  548.4)  n=608 days
-  Senbu       :  2350.6 (SD  537.2)  n=607 days
-  Butsumetsu  :  2337.9 (SD  529.1)  n=610 days
+  Taian       :  2346.1 (SD  546.4)  n=609 days
+  Shakku      :  2324.5 (SD  522.7)  n=608 days
+  Sensho      :  2337.3 (SD  533.3)  n=611 days
+  Tomobiki    :  2343.0 (SD  548.6)  n=608 days
+  Senbu       :  2350.5 (SD  537.4)  n=607 days
+  Butsumetsu  :  2337.5 (SD  528.2)  n=610 days
 
-  Reference (Taian) mean: 2345.6
+  Reference (Taian) mean: 2346.1
   Taian       : ratio=1.0000 (+0.00%)
-  Shakku      : ratio=0.9920 (-0.80%)
-  Sensho      : ratio=0.9956 (-0.44%)
-  Tomobiki    : ratio=0.9988 (-0.12%)
-  Senbu       : ratio=1.0021 (+0.21%)
-  Butsumetsu  : ratio=0.9967 (-0.33%)
+  Shakku      : ratio=0.9908 (-0.92%)
+  Sensho      : ratio=0.9963 (-0.37%)
+  Tomobiki    : ratio=0.9987 (-0.13%)
+  Senbu       : ratio=1.0019 (+0.19%)
+  Butsumetsu  : ratio=0.9963 (-0.37%)
 
 --- Mean Daily Births by Day of Week (Total) ---
   Monday      :  2445.7 (SD  438.6)  n=522 days
@@ -38,19 +38,19 @@ Range: 1,063 - 3,679
 --- Mean Daily Births by Rokuyo and Birth Place ---
   Rokuyo            Total   Hospital     Clinic  Midwifery
   --------------------------------------------------------
-  Taian            2345.6     1271.5     1057.9       12.9
-  Shakku           2326.9     1260.0     1051.0       12.5
-  Sensho           2335.3     1265.4     1053.9       12.6
-  Tomobiki         2342.7     1271.7     1055.2       12.4
-  Senbu            2350.6     1276.2     1057.9       12.9
-  Butsumetsu       2337.9     1267.3     1054.4       12.8
+  Taian            2346.1     1271.5     1058.4       12.9
+  Shakku           2324.5     1258.7     1050.0       12.5
+  Sensho           2337.3     1266.7     1054.5       12.6
+  Tomobiki         2343.0     1272.0     1055.2       12.4
+  Senbu            2350.5     1276.1     1058.0       12.9
+  Butsumetsu       2337.5     1266.9     1054.4       12.8
 
 --- Rokuyo x Day-of-Week Cross-tabulation (Mean Daily Births, Total) ---
 dow         Monday  Tuesday  Wednesday  Thursday  Friday  Saturday  Sunday
 rokuyo                                                                    
-Taian       2489.4   2732.7     2640.9    2558.9  2602.4    1874.2  1610.9
-Shakku      2426.6   2686.1     2555.3    2531.4  2547.9    1907.3  1642.8
-Sensho      2478.5   2709.9     2617.8    2507.9  2503.7    1863.8  1638.0
-Tomobiki    2433.8   2768.3     2640.1    2524.0  2541.7    1843.9  1615.6
-Senbu       2435.5   2777.8     2638.0    2534.9  2542.0    1860.8  1605.7
-Butsumetsu  2410.5   2724.8     2661.4    2561.0  2537.7    1869.6  1624.1
+Taian       2500.9   2733.2     2641.7    2556.4  2602.4    1875.0  1610.9
+Shakku      2417.3   2687.5     2554.5    2531.8  2543.5    1907.3  1642.2
+Sensho      2481.0   2711.5     2616.7    2508.5  2504.8    1861.8  1638.0
+Tomobiki    2430.2   2768.3     2643.6    2522.1  2542.4    1844.3  1615.8
+Senbu       2436.1   2777.5     2638.0    2538.4  2541.6    1859.7  1605.4
+Butsumetsu  2408.9   2722.3     2658.9    2561.0  2540.5    1871.1  1624.7
