@@ -114,7 +114,7 @@ The dataset comprised 8,547,321 live births over 3,653 days (January 1, 2015 to 
 
 Mean daily births showed minimal variation across rokuyo days: Taian 2,346.1, Senbu 2,350.5, Tomobiki 2,343.0, Butsumetsu 2,337.5, Sensho 2,337.3, and Shakku 2,324.5 (Table 1, Figure 1). Before adjustment, the mean was thus highest on Senbu rather than Taian. The maximum difference from the Taian mean was 0.92% (Shakku), compared with a 68.4% range across days of the week (Tuesday 2,732.8 vs. Sunday 1,622.9). In the rokuyo × day-of-week heatmap (Figure 2), day-of-week variation dominated the data structure.
 
-By birth place, the same pattern held for hospitals (mean 1,258.7–1,276.1/day; total 4,634,369 births) and clinics (1,050.0–1,058.4/day; total 3,854,137 births). Midwifery homes had substantially lower volumes (mean 12.4–12.9/day; total 46,304 births).
+By birth place, the variation was similarly small in hospitals (mean 1,258.7–1,276.1/day; total 4,634,369 births) and clinics (1,050.0–1,058.4/day; total 3,854,137 births). Midwifery homes had substantially lower volumes (mean 12.4–12.9/day; total 46,304 births).
 
 ### Primary Analysis
 
@@ -150,7 +150,7 @@ Table 3 shows the sensitivity analyses.
 
 ### Principal Findings
 
-This study found slightly more births on Taian, the most auspicious day of the Japanese six-day calendar, than on the other rokuyo days after adjustment for day of week, holidays, month, and year. On weekdays the difference was 1.1–1.5%, found by the planned regression and by the randomization test alike; on weekends no difference was found. Averaged over all days, the difference was below 1%. There the planned regression, which is conservative in these data, found no significant difference, and the randomization test found one, so whether a difference is detected depends on the method. The same is true of nighttime births on weekdays. In midwifery homes, births were significantly fewer on Tomobiki alone.
+This study found slightly more births on Taian, the most auspicious day of the Japanese six-day calendar, than on the other rokuyo days after adjustment for day of week, holidays, month, and year. On weekdays the difference was 1.1–1.5%, found by the planned regression and by the randomization test alike; on weekends no difference was found. Averaged over all days, the difference was below 1%. There the planned regression, which is conservative in these data, found no significant difference, and the randomization test found one, so whether a difference is detected depends on the method. For nighttime births on weekdays, only the comparison of Taian with the five other days together was significant. In midwifery homes, births were significantly fewer on Tomobiki alone.
 
 ### Interpretation
 
@@ -160,7 +160,7 @@ Some fraction of scheduled deliveries may be timed to coincide with auspicious d
 
 The rokuyo difference on weekdays (RR≈0.985–0.989) is smaller than the 3.9% excess of births on auspicious days that Huang et al. (2020) found in Guangdong, China, driven primarily by cesarean sections [10]. The studies in Taiwan measured cesarean rates rather than numbers of births, so their results—cesarean sections more likely on auspicious days [8] and less frequent in Ghost Month [9]—cannot be compared directly in size.
 
-Several factors may explain a smaller difference in Japan. First, the cesarean section rate in Japan (21.6% of deliveries in 2020 [15]) is lower than in Taiwan (a mean of 34.6% in 1997–2003 [9]), which may limit the scope for choosing the day of birth. Second, rokuyo is a rotating six-day cycle with relatively weak normative pressure compared to the Chinese zodiac or Ghost Month—the latter involves a belief that it is dangerous to be in hospital or have surgery during that month [9].
+If such preferences do affect births less in Japan than elsewhere in East Asia, two factors may contribute. First, the cesarean section rate in Japan (21.6% of deliveries in 2020 [15]) is lower than in Taiwan (a mean of 34.6% in 1997–2003 [9]), which may limit the scope for choosing the day of birth. Second, rokuyo is a rotating six-day cycle with relatively weak normative pressure compared to the Chinese zodiac or Ghost Month—the latter involves a belief that it is dangerous to be in hospital or have surgery during that month [9].
 
 ### Scheduled Deliveries as a Possible Pathway
 
