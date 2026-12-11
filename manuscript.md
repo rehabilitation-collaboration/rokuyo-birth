@@ -90,7 +90,7 @@ Five planned sensitivity analyses assessed the robustness of the primary finding
 
 1. **Holiday-adjacent exclusion (S1):** Removed days within ±1 day of a national holiday (N=3,203 remaining days) to eliminate potential confounding by holiday-adjacent scheduling shifts.
 2. **Special period exclusion (S2):** Removed New Year (December 29–January 3), Golden Week (April 29–May 5), and Obon (August 13–16) (N=3,483 remaining days).
-3. **Weekday/weekend stratification (S3):** Separate models for weekdays only (Monday–Friday, N=2,609 days) and weekends only (Saturday–Sunday, N=1,044 days). The weekdays include 146 public holidays; a model without them was also fitted.
+3. **Weekday/weekend stratification (S3):** Separate models for weekdays only (Monday–Friday, N=2,609 days) and weekends only (Saturday–Sunday, N=1,044 days). The weekdays include 146 public holidays; in this version, a model without them was also fitted.
 4. **Daytime/nighttime stratification (S4):** Births during 9:00–16:59 (proxy for scheduled deliveries) versus all other hours, aggregated to daily totals; in this version also for weekdays only.
 5. **Temporal trend (S5):** Separate models for 2015–2019 (N=1,826 days) and 2020–2024 (N=1,827 days).
 
@@ -138,7 +138,7 @@ Table 3 shows the sensitivity analyses.
 
 **Special period exclusion (S2):** After removing New Year, Golden Week, and Obon, four rokuyo days showed significantly fewer births than Taian, with weekends included (RR 0.990–0.992; Holm P=0.036–0.042); the fifth was Sensho (Holm P=0.056).
 
-**Daytime/nighttime stratification (S4):** Over all days, neither daytime births (9:00–16:59) nor nighttime births differed significantly in the regression (Holm P>0.08 and P=1.0); in the randomization test, daytime births did (P=0.028; nighttime P=0.36). On weekdays, the differences were 1.7–2.3% for daytime births (all Holm P<0.02) and 0.6–0.8% for nighttime births (all Holm P>0.23; randomization P=0.067 for the largest difference and P=0.008 for Taian against the other days together), and larger for daytime births (P=0.001).
+**Daytime/nighttime stratification (S4):** Over all days, neither daytime births (9:00–16:59) nor nighttime births differed significantly in the regression (Holm P>0.08 and P=1.0); in the randomization test, daytime births did (P=0.028; nighttime P=0.36), but the two did not differ detectably for the largest difference (P=0.055) or jointly (P=0.17), only for Taian against the other days together (P=0.016). On weekdays, the differences were 1.7–2.3% for daytime births (all Holm P<0.02) and 0.6–0.8% for nighttime births (all Holm P>0.23; randomization P=0.067 for the largest difference, P=0.19 jointly, and P=0.008 for Taian against the other days together), and larger for daytime births (P=0.001).
 
 **Temporal trend (S5):** Neither the 2015–2019 nor 2020–2024 period showed significant rokuyo differences independently in the regression (all Holm P>0.22; randomization P=0.38 and P=0.048), and the two periods did not differ detectably (P=0.65; Figure 4).
 
@@ -150,7 +150,7 @@ Table 3 shows the sensitivity analyses.
 
 ### Principal Findings
 
-This study found slightly more births on Taian, the most auspicious day of the Japanese six-day calendar, than on the other rokuyo days after adjustment for day of week, holidays, month, and year. On weekdays the difference was 1.1–1.5%, found by the planned regression and by the randomization test alike; on weekends no difference was found. Averaged over all days, the difference was below 1%. There the planned regression, which is conservative in these data, found no significant difference, and the randomization test found one, so whether a difference is detected depends on the method. At nighttime, no single day differed significantly from Taian, but on weekdays the five other days together did (P=0.008 in the randomization test). In midwifery homes, births were significantly fewer on Tomobiki alone.
+This study found slightly more births on Taian, the most auspicious day of the Japanese six-day calendar, than on the other rokuyo days after adjustment for day of week, holidays, month, and year. On weekdays the difference was 1.1–1.5%, found by the planned regression and by the randomization test alike; on weekends no difference was found. Averaged over all days, the difference was below 1%. There the planned regression, which is conservative in these data, found no significant difference, and the randomization test found one, so whether a difference is detected depends on the method. The same is true of nighttime births on weekdays. In midwifery homes, births were significantly fewer on Tomobiki alone.
 
 ### Interpretation
 

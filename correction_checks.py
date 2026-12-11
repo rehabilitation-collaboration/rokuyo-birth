@@ -31,8 +31,8 @@ from rokuyo import cross_check_with_lunardate
 OUT = Path(__file__).parent / "results" / "correction_checks.json"
 CHECK_SETS, CHECK_CALENDARS, CHECK_SEED = 10_000, 999, 5
 CHECKED = ("primary", "hospital", "clinic", "midwifery", "weekday", "weekend")
-DIFFERENCES = [("weekday", "weekend"), ("hospital", "midwifery"), ("weekday_daytime", "weekday_night"),
-               ("2015_2019", "2020_2024")]
+DIFFERENCES = [("weekday", "weekend"), ("hospital", "midwifery"), ("daytime", "night"),
+               ("weekday_daytime", "weekday_night"), ("2015_2019", "2020_2024")]
 
 
 def day_sets(daily, hourly):
