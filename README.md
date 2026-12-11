@@ -10,9 +10,9 @@ This repository contains the analysis code and the manuscript of a study of roku
 
 ## Key Findings
 
-- On weekdays, births on the five other rokuyo days were 1.1–1.5% fewer than on Taian; on weekends no difference was detected
+- After adjustment for day of week, holidays, month, and year, births on the five other rokuyo days were 1.1–1.5% fewer than on Taian on weekdays; on weekends no difference was detected
 - Averaged over all days, the difference was below 1%. The negative binomial regression did not detect it; a test that compares the real calendar with random ones did, so the result over all days depends on the method
-- The reason is unknown: the data do not record the mode of delivery, and a difference could not be ruled out in midwifery homes, where no cesarean sections are performed
+- The reason is unknown: the data do not record the mode of delivery, and births on one of the five days (Tomobiki) were significantly fewer than on Taian in midwifery homes too, where no cesarean sections are performed
 
 ## Data
 
@@ -28,7 +28,7 @@ python data_loader.py          # downloads the data -> data/estat_raw.parquet
 python exploratory.py          # descriptive statistics -> results/descriptive_stats.txt
 python analysis.py             # primary and subgroup analyses -> results/main_analysis.txt
 python sensitivity.py          # sensitivity analyses -> results/sensitivity.txt
-python correction_checks.py    # the other numbers in the text -> results/correction_checks.json
+python correction_checks.py    # the other numbers in the text (ten minutes) -> results/correction_checks.json
 python tables.py               # results/tables.md, results/tables.tex
 python plots.py                # Figures 1 to 4
 python generate_pdf.py         # output/manuscript.pdf
