@@ -32,19 +32,11 @@ RESULTS_DIR = Path(__file__).parent / "results"
 def _holiday_adjacent_dates(df: pd.DataFrame) -> set:
     """Dates that are national holidays or adjacent (1 day before/after).
 
-    Uses jpholiday only (excludes weekends from holiday definition).
+    Uses jpholiday only (excludes weekends from holiday definition). Holidays outside the data count too:
+    2024-12-31 is the day before New Year's Day 2025.
     """
-    national_holidays = set()
-    for d in df["date"].unique():
-        if jpholiday.is_holiday(d):
-            national_holidays.add(d)
-
-    adjacent = set()
-    for d in national_holidays:
-        adjacent.add(d - datetime.timedelta(days=1))
-        adjacent.add(d)
-        adjacent.add(d + datetime.timedelta(days=1))
-    return adjacent
+    one = datetime.timedelta(days=1)
+    return {d for d in df["date"].unique() if any(jpholiday.is_holiday(x) for x in (d - one, d, d + one))}
 
 
 def _special_period_dates(df: pd.DataFrame) -> set:
