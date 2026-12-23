@@ -90,7 +90,8 @@ def main() -> None:
     data = json.loads(RESULTS.read_text())
     data["notice_date"] = "24 December 2026"
     w = data["parts"]["ordinary_weekdays"]
-    data["more"] = {"weekday": w["ratio"] - 1, "low": w["ci"][0] - 1, "high": w["ci"][1] - 1, "all": data["parts"]["all_days"]["ratio"] - 1}
+    data["more"] = {"weekday": w["ratio"] - 1, "low": w["ci"][0] - 1, "high": w["ci"][1] - 1, "all": data["parts"]["all_days"]["ratio"] - 1,
+                    "all_low": data["parts"]["all_days"]["ci"][0] - 1, "all_high": data["parts"]["all_days"]["ci"][1] - 1}
     data["extra_births"] = data["mean_weekday_births"] * data["more"]["weekday"]
     text = fill((HERE / "template.md").read_text(encoding="utf-8"), data)
     left = re.findall(r"\{\{.*?\}\}", text)

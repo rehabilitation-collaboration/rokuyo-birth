@@ -10,7 +10,7 @@ Corresponding author: Mizuki Shirai, rehabilitation.collaboration@gmail.com. ORC
 
 Date of this notice: 24 December 2026.
 
-This is a corrected and rewritten version of the paper first posted on SSRN on 13 July 2026 (abstract 7083658). The first version reported no significant difference over all days, and said that a difference appears only when deliveries can be scheduled, which it had not measured. Its P values were too large for a six-day cycle. A corrected version of 11 December 2026 added a test against random calendars and said that the result over all days depended on the method. The present version uses that test alone, with one comparison: Taian against the other five days. With it, births over all days are 1.1% more frequent on Taian (Table 1). It drops the other models and the comparisons with weddings and other customs. Earlier versions are kept in the repository under the tags v1.0-as-posted and v2.0-corrected, and CORRECTIONS.md there lists the corrected items.
+This is a corrected and rewritten version of the paper first posted on SSRN on 13 July 2026 (abstract 7083658). The first version reported no significant difference over all days, and said that a difference appears only when deliveries can be scheduled, which it had not measured. Its method could miss real differences, because its P values were too large. A corrected version of 11 December 2026 added a test against random calendars and said that the result over all days depended on the method. The present version uses only that kind of test, and its main comparison is Taian against the other five days. The conclusion for all days has changed: births are 1.1% more frequent on Taian (95% CI 0.6% to 1.5%). It drops the other models and the comparisons with weddings and other customs. Earlier versions are kept in the repository under the tags v1.0-as-posted and v2.0-corrected, and CORRECTIONS.md there lists the corrected items.
 
 End of Notice.
 
@@ -20,7 +20,7 @@ Background: Rokuyo is a six-day cycle of lucky and unlucky days printed on many 
 
 Methods: We used national numbers of births per day from 2015 to 2024 (8,549,425 births). Births on Taian were compared with those on the other five days by Poisson regression with terms for day of week, each month and holidays. P values and confidence intervals came from 20,000 random calendars, in which the cycle started at a random day in each lunar month.
 
-Results: On ordinary weekdays, births on Taian were 1.3% more frequent than on the other days (95% CI 0.8% to 1.8%). On weekends and holidays the ratio was 1.001 (0.993 to 1.009). On ordinary weekdays the ratio was 1.020 (1.013 to 1.027) from 9:00 to 16:59 and 1.005 (1.001 to 1.010) at other hours.
+Results: On ordinary weekdays, births on Taian were 1.3% more frequent than on the other days (95% CI 0.8% to 1.8%), and over all days 1.1%. On weekends and holidays the ratio was 1.001 (0.993 to 1.009). On ordinary weekdays the ratio was 1.020 (1.013 to 1.027) from 9:00 to 16:59 and 1.005 (1.001 to 1.010) at other hours.
 
 Conclusions: On ordinary weekdays, slightly more children were born on Taian than on the other days, mainly in the daytime. This is what would be seen if a few planned deliveries were moved to a lucky day, but the data do not record how or why a delivery took place on a given day.
 
@@ -28,11 +28,11 @@ Keywords: rokuyo; Taian; births; day of the week; Japan.
 
 ## Introduction
 
-Rokuyo gives each day one of six names in a fixed order: Sensho, Tomobiki, Senbu, Butsumetsu, Taian and Shakku. Taian is held to be lucky and Butsumetsu unlucky. At one Japanese hospital in 1992 to 1995, more patients went home on Taian (a mean of 25.8 per day) than on Butsumetsu (19.3) [1].
+Rokuyo gives each day one of six names. Within a month of the traditional lunar calendar they follow a fixed order: Sensho, Tomobiki, Senbu, Butsumetsu, Taian and Shakku. Each lunar month starts again at a set name. Taian is held to be lucky and Butsumetsu unlucky. At one Japanese hospital in 1992 to 1995, more patients were discharged alive on Taian (a mean of 25.8 per day) than on Butsumetsu (19.3) [1].
 
 In Japan fewer children are born on weekends and holidays than on other days [2]. This suggests that the day of some births depends on the working days of hospitals. Families or hospitals could then also choose a lucky day.
 
-The first version of this study addressed this question with methods that had errors [3]. Here we ask whether births are more frequent on Taian than on the other five days, and whether this differs between weekdays and weekends, by time of day and by place of birth.
+The first version of this study addressed this question with methods that had errors [3]. Here we ask whether births are more frequent on Taian than on the other five days, and whether this differs between ordinary weekdays and other days and by time of day. We also give the ratio by place of birth.
 
 ## Methods
 
@@ -44,15 +44,15 @@ Rokuyo follows from the month and day of the traditional lunar calendar. We comp
 
 ### Comparison
 
-Ordinary weekdays are Monday to Friday except national holidays, the New Year period (29 December to 3 January) and the Obon period (13 to 16 August). All other days are called weekends and holidays. For each group of days we fitted a Poisson regression of the daily number of births. It had terms for the day of the week, each month of each year, holidays, each day of the New Year period, and Obon. We then estimated the ratio of births on Taian to births on the other five days. This was done with one step from the model without rokuyo.
+Ordinary weekdays are Monday to Friday except national holidays, the New Year period (29 December to 3 January) and the Obon period (13 to 16 August). All other days are called weekends and holidays. For each group of days we fitted a Poisson regression of the daily number of births. It had terms for the day of the week and each month of each year. For groups with such days it also had terms for holidays on weekdays, holidays on weekends, each day of the New Year period, and Obon. The ratio of births on Taian to births on the other five days was estimated from this model by one Newton step.
 
-Births on neighbouring days are correlated, so the usual standard errors may be wrong for a six-day cycle. We therefore compared the real calendar with 20,000 random calendars. In these the six names ran in their usual order, but each of the 125 lunar months started at a random name. The P value is the share of calendars with a ratio at least as far from 1 as the real one. The 95% confidence interval was taken from the spread of the random ratios. The difference between two groups of days or hours was tested with the same random calendars.
+Births on neighbouring days are correlated, so the usual standard errors may be wrong for a six-day cycle. We therefore compared the real calendar with 20,000 random calendars. In these the six names ran in their usual order, but each of the 125 lunar months started at a random name. The P value is the share of calendars, counting the real one, with a log ratio at least as far from 0 as the real one. For the 95% confidence interval, the 97.5th and 2.5th percentiles of the random log ratios were subtracted from the real log ratio. The difference between two groups of days or hours was tested with the same random calendars.
 
-For ordinary weekdays we also estimated the ratio for each of the other five names, and the ratio for Taian by time of day and place of birth. Daytime was 9:00 to 16:59, as in the earlier versions. Sensitivity analyses split the period into two halves and left out days next to a holiday. P values are not adjusted for the number of comparisons.
+For ordinary weekdays we also estimated the ratio for each of the other five names, and the ratio for Taian by time of day and in hospitals, clinics and midwifery homes. Daytime was 9:00 to 16:59, as in the earlier versions. Sensitivity analyses split the period into two halves and left out days next to a holiday. P values are not adjusted for the number of comparisons.
 
 ### Changes from earlier versions
 
-The analyses were not registered. They were fixed in writing before they were run, but after the results of the earlier versions were known. The plan named least squares, which was replaced by Poisson regression before any result was seen. The version of 11 December 2026 had already compared Taian with the other five days by random calendars, as a secondary test (P < 0.001 on weekdays, 0.45 on weekends and 0.004 over all days). Its main test, of the largest of five differences, gave P = 0.034 over all days. It also reported fewer births on Tomobiki in midwifery homes (P = 0.042); single names are not compared in small groups here.
+The analyses were not registered. They were fixed in writing before they were run, but after the results of the earlier versions were known. The plan named least squares, which was replaced by Poisson regression before any result was seen. The version of 11 December 2026 had already compared Taian with the other five days by random calendars, as a secondary test (P < 0.001 on weekdays, 0.45 on weekends and 0.004 over all days). Its model had other terms and its weekdays included holidays, so its values differ from those here. Its main test, of the largest of five differences, gave P = 0.034 over all days. It also reported fewer births on Tomobiki in midwifery homes (P = 0.042), not tested again here. We made the comparison of Taian the main one because the question is about the lucky day, but we knew these results.
 
 ## Results
 
@@ -64,13 +64,13 @@ The difference on Taian was larger from 9:00 to 16:59 than at other hours (P < 0
 
 ## Discussion
 
-Slightly more children were born on Taian than on the other days, on ordinary weekdays and mainly during daytime hours. The difference is small, about 35 births in the whole country on each Taian that is an ordinary weekday.
+Slightly more children were born on Taian than on the other days, on ordinary weekdays and mainly during daytime hours. The difference is small. Applied to the mean number of births, it is about 35 births in the whole country on a Taian that is an ordinary weekday.
 
 This pattern is compatible with some planned deliveries being moved to Taian. However, the statistics record neither the kind of delivery nor the wishes of families and hospitals. Other explanations, such as the choice of the date in the birth report, cannot be tested with these data.
 
-A smaller difference was also seen outside 9:00 to 16:59. Some deliveries started in the daytime may end in the evening. In midwifery homes the ratio was too imprecise to show whether a difference exists.
+A smaller difference was also seen outside 9:00 to 16:59. Some deliveries started in the daytime may end in the evening.
 
-This study has four main limitations. First, it covers the whole country and cannot show who chose the day. Second, the split into ordinary weekdays and other days was made after earlier results were known. Third, the random calendars assume that no other cause of births follows the rokuyo cycle. Fourth, births of children without Japanese nationality are not counted.
+This study has four main limitations. First, it covers the whole country and cannot show who chose the day. Second, the split into ordinary weekdays and other days was made after earlier results were known. Third, the test assumes that no other cause of births follows the rokuyo cycle and that each lunar month could have started at any name, although the real calendar sets it. Fourth, births of children without Japanese nationality are not counted.
 
 ## Declarations
 
@@ -97,7 +97,7 @@ This study has four main limitations. First, it covers the whole country and can
 
 ## Tables and figures
 
-**Table 1.** Births on Taian relative to the other five rokuyo days. CI, confidence interval.
+**Table 1.** Births on Taian relative to the other five rokuyo days. Births at home or elsewhere are not shown by place. CI, confidence interval.
 
 [[Table 1: ../results/table1.md]]
 
