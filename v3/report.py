@@ -5,7 +5,7 @@ import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 R = Path(__file__).resolve().parent / "results"; D = json.loads((R / "results.json").read_text()); P, G, S = D["parts"], D["weekday_groups"], D["sensitivity"]
 def table(name, head, rows): (R / name).write_text("\n".join("| " + " | ".join(r) + " |" for r in [head, ["---"] * len(head)] + rows) + "\n")
-ROWS = [("Ordinary weekdays", P["ordinary_weekdays"]), ("Weekends and holidays", P["weekends_holidays"]), ("All days", P["all_days"]), ("Ordinary weekdays, 9:00 to 16:59", G["daytime"]), ("Ordinary weekdays, other hours", G["other_hours"]),
+ROWS = [("Ordinary weekdays", P["ordinary_weekdays"]), ("Weekends and holidays", P["weekends_holidays"]), ("All days", P["all_days"]), ("Ordinary weekdays, 9:00 to 16:59", G["daytime"]), ("Ordinary weekdays, 17:00 to 8:59", G["other_hours"]),
         ("Ordinary weekdays, hospitals", G["hospital"]), ("Ordinary weekdays, clinics", G["clinic"]), ("Ordinary weekdays, midwifery homes", G["midwifery"]), ("Ordinary weekdays, 2015 to 2019", S["2015_2019"]),
         ("Ordinary weekdays, 2020 to 2024", S["2020_2024"]), ("Ordinary weekdays not next to a holiday", S["not_next_to_holiday"])]
 table("table1.md", ["Days and births", "Days", "Births", "Taian against the other five days, ratio (95% CI)", "P"],
